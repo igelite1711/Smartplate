@@ -1,0 +1,8 @@
+{
+  "name": "SmartPlate Pro",
+  "description": "An AI-powered nutrition coach and meal planner that helps you track your macros, plan meals within your budget, and get real-time advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
